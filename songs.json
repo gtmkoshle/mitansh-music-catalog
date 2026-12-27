@@ -1,17 +1,46 @@
 
 {
-  "id": "cg_001",
-  "title": "मोर मया के गीत",
-  "artist": "Mitan Melody",
-  "album": "CG Romantic Songs",
-  "language": "Chhattisgarhi",
-  "category": "romantic",
-  "audioUrl": "",
-  "artworkUrl": "",
-  "duration": 0,
-  "license": "",
-  "sourceUrl": "",
-  "streamingAllowed": false,
-  "downloadAllowed": false,
-  "enabled": false
+  "appName": "Mitansh Music",
+  "version": 1,
+  "catalogVersion": "1.0.0",
+  "description": "Authorized Hindi and Chhattisgarhi Music Catalog",
+  "categories": [
+    {
+      "id": "hindi",
+      "name": "Hindi Music",
+      "nameHindi": "हिंदी गाने",
+      "enabled": true
+    },
+    {
+      "id": "chhattisgarhi",
+      "name": "Chhattisgarhi Music",
+      "nameHindi": "छत्तीसगढ़ी गाने",
+      "enabled": true
+    },
+    {
+      "id": "panthi",
+      "name": "Panthi Bhajan",
+      "nameHindi": "पंथी भजन",
+      "enabled": true
+    },
+    {
+      "id": "devotional",
+      "name": "Devotional Music",
+      "nameHindi": "भक्ति गीत",
+      "enabled": true
+    },
+    {
+      "id": "romantic",
+      "name": "Romantic Music",
+      "nameHindi": "प्रेम गीत",
+      "enabled": true
+    },
+    {
+      "id": "folk",
+      "name": "Folk Music",
+      "nameHindi": "लोकगीत",
+      "enabled": true
+    }
+  ],
+  "songs": []
 }
